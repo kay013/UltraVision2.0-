@@ -1,0 +1,5 @@
+[
+  { "id": "basic", "name": "Básico", "price": 19.90, "quality": "HD", "screens": 1 },
+  { "id": "standard", "name": "Padrão", "price": 29.90, "quality": "Full HD", "screens": 2 },
+  { "id": "premium", "name": "Premium", "price": 39.90, "quality": "4K", "screens": 4 }
+]
